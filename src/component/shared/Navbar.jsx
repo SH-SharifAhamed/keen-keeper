@@ -34,19 +34,19 @@ const Navbar = () => {
                           ${open ? "block" : "hidden"}`}
              >
                <li className="text-xl">
-                 <Link to="/">
+                 <Link to="/" className="flex items-center gap-1">
                    <AiOutlineHome />
                    Home
                  </Link>
                </li>
-               <li>
-                 <Link to="/timeline">
+               <li className="text-xl">
+                 <Link to="/timeline" className="flex items-center gap-1">
                    <FaRegClock />
                    Timeline
                  </Link>
                </li>
-               <li>
-                 <Link to="/stats">
+               <li className="text-xl">
+                 <Link to="/stats" className="flex items-center gap-1">
                    <FaChartLine />
                    Stats
                  </Link>
