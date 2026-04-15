@@ -4,6 +4,7 @@ import { GiHamburgerMenu } from "react-icons/gi";
 import { AiOutlineHome } from "react-icons/ai";
 import { FaRegClock } from "react-icons/fa6";
 import { FaChartLine } from "react-icons/fa6";
+import MyNavLink from '../shared/MyNavLink';
 
 
 
@@ -34,40 +35,15 @@ const Navbar = () => {
                           ${open ? "block" : "hidden"}`}
              >
                <li className="text-xl">
-                 <NavLink
-                   to="/"
-                   className={({ isActive }) =>
-                     `flex items-center gap-1 px-3 py-1 rounded
-                    ${isActive ? "bg-[#244D3F] text-white" : "text-gray-500"}`
-                   }
-                 >
-                   <AiOutlineHome />
+                 <MyNavLink to={"/"} icon={AiOutlineHome}>
                    Home
-                 </NavLink>
+                 </MyNavLink>
                </li>
                <li className="text-xl">
-                 <NavLink
-                   to="/timeline"
-                   className={({ isActive }) =>
-                     `flex items-center gap-1 px-3 py-1 rounded
-                    ${isActive ? "bg-[#244D3F] text-white" : "text-gray-500"}`
-                   }
-                 >
-                   <FaRegClock />
-                   Timeline
-                 </NavLink>
+                 <MyNavLink to={"/timeline"} icon={FaRegClock}>Timeline</MyNavLink>
                </li>
                <li className="text-xl">
-                 <NavLink
-                   to="/stats"
-                   className={({ isActive }) =>
-                     `flex items-center gap-1 px-3 py-1 rounded
-                    ${isActive ? "bg-[#244D3F] text-white" : "text-gray-500"}`
-                   }
-                 >
-                   <FaChartLine />
-                   Stats
-                 </NavLink>
+                 <MyNavLink to={"/stats"} icon={FaChartLine}>Stats</MyNavLink>
                </li>
              </ul>
            </div>

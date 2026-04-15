@@ -4,7 +4,7 @@ import "./index.css";
 import { RouterProvider, createBrowserRouter } from "react-router-dom";
 import RootLayout from "./layout/RootLayout";
 import NotFoundPage from "./pages/notFound/NotFoundPage";
-
+import Home from "./pages/homepage/Home";
 
 
 const router = createBrowserRouter([
@@ -13,15 +13,15 @@ const router = createBrowserRouter([
     element: <RootLayout />,
     children: [
       {
-        path: "",
-        element: <h1>Home</h1>,
+       index: true,
+        element: <Home />,
       },
       {
-        path: "timeline",
+        path: "Timeline",
         element: <h1>Timeline</h1>,
       },
       {
-        path: "stats",
+        path: "Stats",
         element: <h1>Stats</h1>,
       },
     ],
