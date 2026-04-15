@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "David Kim",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "lastInteraction": "62d ago",
+    "tags": ["WORK"],
+    "status": "Almost Due"
+  },
+  {
+    "id": 2,
+    "name": "Emma Wilson",
+    "avatar": "https://i.pravatar.cc/150?img=2",
+    "lastInteraction": "62d ago",
+    "tags": ["FAMILY"],
+    "status": "Overdue"
+  },
+  {
+    "id": 3,
+    "name": "Lisa Nakamura",
+    "avatar": "https://i.pravatar.cc/150?img=3",
+    "lastInteraction": "62d ago",
+    "tags": ["WORK"],
+    "status": "Overdue"
+  },
+  {
+    "id": 4,
+    "name": "James Wright",
+    "avatar": "https://i.pravatar.cc/150?img=4",
+    "lastInteraction": "62d ago",
+    "tags": ["HOBBY", "TRAVEL"],
+    "status": "Overdue"
+  },
+  {
+    "id": 5,
+    "name": "David Kim",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "lastInteraction": "62d ago",
+    "tags": ["WORK"],
+    "status": "Overdue"
+  },
+  {
+    "id": 6,
+    "name": "Emma Wilson",
+    "avatar": "https://i.pravatar.cc/150?img=6",
+    "lastInteraction": "62d ago",
+    "tags": ["FAMILY"],
+    "status": "On-Track"
+  },
+  {
+    "id": 7,
+    "name": "Lisa Nakamura",
+    "avatar": "https://i.pravatar.cc/150?img=7",
+    "lastInteraction": "62d ago",
+    "tags": ["WORK"],
+    "status": "On-Track"
+  },
+  {
+    "id": 8,
+    "name": "James Wright",
+    "avatar": "https://i.pravatar.cc/150?img=8",
+    "lastInteraction": "62d ago",
+    "tags": ["HOBBY", "TRAVEL"],
+    "status": "Almost Due"
+  },
+  {
+    "id": 9,
+    "name": "David Kim",
+    "avatar": "https://i.pravatar.cc/150?img=9",
+    "lastInteraction": "62d ago",
+    "tags": ["WORK"],
+    "status": "Almost Due"
+  },
+  {
+    "id": 10,
+    "name": "Emma Wilson",
+    "avatar": "https://i.pravatar.cc/150?img=10",
+    "lastInteraction": "62d ago",
+    "tags": ["FAMILY"],
+    "status": "Overdue"
+  },
+  {
+    "id": 11,
+    "name": "Lisa Nakamura",
+    "avatar": "https://i.pravatar.cc/150?img=11",
+    "lastInteraction": "62d ago",
+    "tags": ["WORK"],
+    "status": "Overdue"
+  },
+  {
+    "id": 12,
+    "name": "James Wright",
+    "avatar": "https://i.pravatar.cc/150?img=12",
+    "lastInteraction": "62d ago",
+    "tags": ["HOBBY", "TRAVEL"],
+    "status": "On-Track"
+  }
+]

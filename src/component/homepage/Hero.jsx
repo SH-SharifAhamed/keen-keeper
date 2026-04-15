@@ -13,7 +13,7 @@ const Hero = () => {
              nurture the relationships that matter most.
            </p>
            <button
-             className="mx-auto block group flex juestify-center items-center gap-2 
+             className="mx-auto group flex justify-center items-center gap-2 
                    bg-[#244D3F] text-white 
                    px-5 py-2.5 rounded-xl font-medium
                    shadow-md
