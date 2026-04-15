@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 import { GiHamburgerMenu } from "react-icons/gi";
 import { AiOutlineHome } from "react-icons/ai";
 import { FaRegClock } from "react-icons/fa6";
@@ -34,22 +34,40 @@ const Navbar = () => {
                           ${open ? "block" : "hidden"}`}
              >
                <li className="text-xl">
-                 <Link to="/" className="flex items-center gap-1">
+                 <NavLink
+                   to="/"
+                   className={({ isActive }) =>
+                     `flex items-center gap-1 px-3 py-1 rounded
+                    ${isActive ? "bg-[#244D3F] text-white" : "text-gray-500"}`
+                   }
+                 >
                    <AiOutlineHome />
                    Home
-                 </Link>
+                 </NavLink>
                </li>
                <li className="text-xl">
-                 <Link to="/timeline" className="flex items-center gap-1">
+                 <NavLink
+                   to="/timeline"
+                   className={({ isActive }) =>
+                     `flex items-center gap-1 px-3 py-1 rounded
+                    ${isActive ? "bg-[#244D3F] text-white" : "text-gray-500"}`
+                   }
+                 >
                    <FaRegClock />
                    Timeline
-                 </Link>
+                 </NavLink>
                </li>
                <li className="text-xl">
-                 <Link to="/stats" className="flex items-center gap-1">
+                 <NavLink
+                   to="/stats"
+                   className={({ isActive }) =>
+                     `flex items-center gap-1 px-3 py-1 rounded
+                    ${isActive ? "bg-[#244D3F] text-white" : "text-gray-500"}`
+                   }
+                 >
                    <FaChartLine />
                    Stats
-                 </Link>
+                 </NavLink>
                </li>
              </ul>
            </div>
