@@ -1,18 +1,44 @@
-import React, { use } from "react";
-// import React, {useEffect, useState } from 'react';
+import React, { useEffect, useState } from "react";
+import { GridLoader } from "react-spinners";
 
-const friendsPromise = fetch("/data.json").then((res) => res.json());
 
+// const friendsPromise = fetch("/data.json").then((res) => res.json());
 const Friends = () => {
-  const friends = use(friendsPromise);
-     // console.log(friends, "friends");
-     
-     const statusColor = {
-       Overdue: "bg-red-500",
-       "On-Track": "bg-green-700",
-       "Almost Due": "bg-yellow-400",
-     };
+  const [friends, setFriends] = useState([]);
+  const [loading, setLoading] = useState(true);
 
+
+  useEffect(() => {
+    const fetchData = async () => {
+      const res = await fetch("/data.json");
+      const data = await res.json();
+
+
+      setTimeout(() => {
+        setLoading(false);
+      }, 2000);
+
+      setFriends(data);
+      // setLoading(false);
+    };
+    fetchData();
+  }, []);
+
+
+  const statusColor = {
+    Overdue: "bg-red-500",
+    "On-Track": "bg-green-700",
+    "Almost Due": "bg-yellow-400",
+  };
+
+  if (loading) {
+    return <div className="flex justify-center items-center">
+        <GridLoader color="#244D3F" size={10} />
+      </div>
+  }
+
+  
+  
   return (
     <div className="container mx-auto bg-[#F8FAFC] px-4 sm:px-8 lg:px-16 py-3 my-10">
       <h2 className="font-semibold text-2xl text-[#1F2937]">Your Friends</h2>

@@ -5,6 +5,7 @@ import { RouterProvider, createBrowserRouter } from "react-router-dom";
 import RootLayout from "./layout/RootLayout";
 import NotFoundPage from "./pages/notFound/NotFoundPage";
 import Home from "./pages/homepage/Home";
+import Stats from "./pages/stats/Stats";
 
 
 const router = createBrowserRouter([
@@ -22,7 +23,7 @@ const router = createBrowserRouter([
       },
       {
         path: "Stats",
-        element: <h1>Stats</h1>,
+        element: <Stats />,
       },
     ],
 
