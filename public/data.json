@@ -2,42 +2,52 @@
   {
     "id": 1,
     "name": "David Kim",
-    "avatar": "https://i.pravatar.cc/150?img=1",
+    "avatar": "/image/download.jpg",
     "lastInteraction": "62d ago",
     "tags": ["WORK"],
-    "status": "Almost Due"
+    "status": "Almost Due",
+    "relationship": "Former colleague, great mentor",
+    "email": "david.kim92@gmail.com"
   },
   {
     "id": 2,
-    "name": "Emma Wilson",
-    "avatar": "https://i.pravatar.cc/150?img=2",
+    "name": "Mr bean",
+    "avatar": "/image/download (1).jpg",
     "lastInteraction": "62d ago",
     "tags": ["FAMILY"],
-    "status": "Overdue"
+    "status": "Overdue",
+    "relationship": "Former colleague, great mentor",
+    "email": "emma.wilson01@yahoo.com"
   },
   {
     "id": 3,
     "name": "Lisa Nakamura",
-    "avatar": "https://i.pravatar.cc/150?img=3",
+    "avatar": "/image/download (2).jpg",
     "lastInteraction": "62d ago",
     "tags": ["WORK"],
-    "status": "Overdue"
+    "status": "Overdue",
+    "relationship": "Former colleague, great mentor",
+    "email": "lisa.nakamura.dev@gmail.com"
   },
   {
     "id": 4,
     "name": "James Wright",
-    "avatar": "https://i.pravatar.cc/150?img=4",
+    "avatar": "/image/download (3).jpg",
     "lastInteraction": "62d ago",
     "tags": ["HOBBY", "TRAVEL"],
-    "status": "Overdue"
+    "status": "Overdue",
+    "relationship": "Former colleague, great mentor",
+    "email": "james.wright77@outlook.com"
   },
   {
     "id": 5,
     "name": "David Kim",
-    "avatar": "https://i.pravatar.cc/150?img=5",
+    "avatar": "/image/download (4).jpg",
     "lastInteraction": "62d ago",
     "tags": ["WORK"],
-    "status": "Overdue"
+    "status": "Overdue",
+    "relationship": "Former colleague, great mentor",
+    "email": "david.kim.work@gmail.com"
   },
   {
     "id": 6,
@@ -45,54 +55,68 @@
     "avatar": "https://i.pravatar.cc/150?img=6",
     "lastInteraction": "62d ago",
     "tags": ["FAMILY"],
-    "status": "On-Track"
+    "status": "On-Track",
+    "relationship": "Former colleague, great mentor",
+    "email": "emma.family88@gmail.com"
   },
   {
     "id": 7,
     "name": "Lisa Nakamura",
-    "avatar": "https://i.pravatar.cc/150?img=7",
+    "avatar": "/image/download (5).jpg",
     "lastInteraction": "62d ago",
     "tags": ["WORK"],
-    "status": "On-Track"
+    "status": "On-Track",
+    "relationship": "Former colleague, great mentor",
+    "email": "lisa.nakamura21@yahoo.com"
   },
   {
     "id": 8,
     "name": "James Wright",
-    "avatar": "https://i.pravatar.cc/150?img=8",
+    "avatar": "/image/download (6).jpg",
     "lastInteraction": "62d ago",
     "tags": ["HOBBY", "TRAVEL"],
-    "status": "Almost Due"
+    "status": "Almost Due",
+    "relationship": "Former colleague, great mentor",
+    "email": "james.travel@gmail.com"
   },
   {
     "id": 9,
     "name": "David Kim",
-    "avatar": "https://i.pravatar.cc/150?img=9",
+    "avatar": "/image/download (7).jpg",
     "lastInteraction": "62d ago",
     "tags": ["WORK"],
-    "status": "Almost Due"
+    "status": "Almost Due",
+    "relationship": "Former colleague, great mentor",
+    "email": "david.kim.dev@outlook.com"
   },
   {
     "id": 10,
     "name": "Emma Wilson",
-    "avatar": "https://i.pravatar.cc/150?img=10",
+    "avatar": "/image/download (8).jpg",
     "lastInteraction": "62d ago",
     "tags": ["FAMILY"],
-    "status": "Overdue"
+    "status": "Overdue",
+    "relationship": "Former colleague, great mentor",
+    "email": "emma.wilson.dev@gmail.com"
   },
   {
     "id": 11,
-    "name": "Lisa Nakamura",
-    "avatar": "https://i.pravatar.cc/150?img=11",
+    "name": "Elijah wood",
+    "avatar": "/image/download (9).jpg",
     "lastInteraction": "62d ago",
     "tags": ["WORK"],
-    "status": "Overdue"
+    "status": "Overdue",
+    "relationship": "Former colleague, great mentor",
+    "email": "jannat.akter01@yahoo.com"
   },
   {
     "id": 12,
-    "name": "James Wright",
-    "avatar": "https://i.pravatar.cc/150?img=12",
+    "name": "johnny depp",
+    "avatar": "/image/johnny depp.jpg",
     "lastInteraction": "62d ago",
     "tags": ["HOBBY", "TRAVEL"],
-    "status": "On-Track"
+    "status": "On-Track",
+    "relationship": "Former colleague, great mentor",
+    "email": "rahim.khan92@gmail.com"
   }
 ]
