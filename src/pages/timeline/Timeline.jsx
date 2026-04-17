@@ -11,7 +11,6 @@ const Timeline = () => {
           filter === "all"
                ? timelineOpen
                : timelineOpen.filter((item) => item.type === filter);
-
      
   return (
     <div className="container mx-auto px-10 mt-4 space-y-4">

@@ -1,50 +1,55 @@
-import React from "react";
-import { Pie } from "recharts";
+import React, { useContext } from "react";
+import { Legend, Pie, Tooltip } from "recharts";
 import { PieChart } from "recharts";
-// import { RechartsDevtools } from "@recharts/devtools";
 import { ResponsiveContainer } from "recharts";
+import { TimelineContext } from "../../context/TimelineContext";
 
 
 
+const Stats = () => {
+
+  const { timelineOpen } = useContext(TimelineContext);
+  
 
 
+  const data = [
+    { name: "Call", value: timelineOpen.length, fill: "#0088FE" },
+    { name: "Text", value: timelineOpen.length, fill: "#FFBB28" },
+    { name: "Video Call", value: timelineOpen.length, fill: "#FF8042" },
+  ];
 
 
-const data = [
-  { name: "Group A", value: 400 },
-  { name: "Group B", value: 300 },
-  { name: "Group C", value: 300 },
-  { name: "Group D", value: 200 },
-];
-
-const Stats = ({ isAnimationActive = true }) => {
   return (
-    <div>
-      <h2 className="text-3xl">Stats</h2>
+    <div className="container mx-auto px-10 mt-4 space-y-4">
+      <h1 className="text-3xl font-bold my-4">Friendship Analytics</h1>
 
-      <PieChart
-        style={{
-          width: "100%",
-          maxWidth: "500px",
-          maxHeight: "80vh",
-          aspectRatio: 1,
-        }}
-        responsive
-      >
-        <Pie
-          data={data}
-          innerRadius="80%"
-          outerRadius="100%"
-          // Corner radius is the rounded edge of each pie slice
-          cornerRadius="50%"
-          fill="#8884d8"
-          // padding angle is the gap between each pie slice
-          paddingAngle={5}
-          dataKey="value"
-          isAnimationActive={isAnimationActive}
-        />
-        <RechartsDevtools />
-      </PieChart>
+      <div className="w-full flex justify-center ">
+        <p className="font-bold text-[#1F2937]">By Interaction Type</p>
+      
+        <PieChart
+          style={{
+            width: "100%",
+            maxWidth: "500px",
+            maxHeight: "80vh",
+            aspectRatio: 1,
+          }}
+          responsive
+        >
+          <Pie
+            data={data}
+            innerRadius="80%"
+            outerRadius="100%"
+            cornerRadius="50%"
+            fill="#8884d8"
+            paddingAngle={5}
+            dataKey="value"
+            isAnimationActive={true}
+          />
+          <Legend />
+          <Tooltip />
+            </PieChart>
+      
+      </div>
     </div>
   );
 };
