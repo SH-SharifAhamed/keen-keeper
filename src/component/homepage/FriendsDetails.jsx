@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useContext, useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { GridLoader } from "react-spinners";
 import { RiNotificationSnoozeLine } from "react-icons/ri";
@@ -9,20 +9,16 @@ import { MdOutlineTextsms } from "react-icons/md";
 import { FiVideo } from "react-icons/fi";
 import { FaHistory } from "react-icons/fa";
 import { FaCommentDots, FaVideo, FaUserFriends } from "react-icons/fa";
+import { TimelineContext } from "../../context/TimelineContext";
 
 const FriendsDetails = () => {
   const { id } = useParams();
   const [friend, setFriend] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [timelineOpen, setTimelineOpen] = useState([]);
-
-  // const timelineOpen = [
-  //   {
-  //     type: "Text",
-  //     description: "Asked for career advice",
-  //     date: "Jan 28, 2026",
-  //   },
-  // ];
+  // const [timelineOpen, setTimelineOpen] = useState([]);
+  
+  
+  const { timelineOpen, setTimelineOpen } = useContext(TimelineContext);
 
   const cardStyle =
     "bg-white rounded p-4 border-2 border-gray-300 transition-all duration-300 hover:shadow-xl hover:-translate-y-2 hover:scale-[1.02]";
@@ -64,6 +60,53 @@ const FriendsDetails = () => {
     setTimelineOpen((prev) => [...prev, newEntry]);
   };
 
+  const handleSnooze = () => {
+    const newEntry = {
+      id: Date.now(),
+      type: "Snooze",
+      description: "Snoozed for 2 weeks",
+      date: new Date().toLocaleDateString(),
+    };
+
+    setTimelineOpen((prev) => [...prev, newEntry]);
+  };
+
+
+  const handleArchive = () => {
+    const newEntry = {
+      id: Date.now(),
+      type: "Archive",
+      description: "Friend archived",
+      date: new Date().toLocaleDateString(),
+    };
+
+    setTimelineOpen((prev) => [...prev, newEntry]);
+
+    setFriend((prev) => ({
+      ...prev,
+      archived: true,
+    }));
+  };
+
+
+  const handleDelete = () => {
+    const newEntry = {
+      id: Date.now(),
+      type: "Delete",
+      description: "Friend deleted",
+      date: new Date().toLocaleDateString(),
+    };
+
+    setTimelineOpen((prev) => [...prev, newEntry]);
+
+    
+    setFriend(null);
+  };
+
+
+
+
+
   return (
     <div className="container mx-auto grid grid-cols-1 lg:grid-cols-3 gap-2 mt-10 text-center bg-[#E9E9E9]">
       <div className="lg:col-span-1">
@@ -88,18 +131,21 @@ const FriendsDetails = () => {
 
         <div className="card-2 p-2 flex flex-col gap-2">
           <button
+            onClick={handleSnooze}
             className={`${cardStyle} flex gap-3 items-center justify-center w-full text-center ease-out`}
           >
             <RiNotificationSnoozeLine /> Snooze 2 Weeks
           </button>
 
           <button
+            onClick={handleArchive}
             className={`${cardStyle} flex gap-3 w-full justify-center items-center ease-out`}
           >
             <FiArchive /> Archive
           </button>
 
           <button
+            onClick={handleDelete}
             className={`${cardStyle} flex gap-3 justify-center items-center text-red-500 font-semibold w-full text-center ease-out`}
           >
             <RiDeleteBin5Line /> Delete

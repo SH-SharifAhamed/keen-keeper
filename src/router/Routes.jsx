@@ -1,10 +1,10 @@
-import { createBrowserRouter } from "react-router";
+import { createBrowserRouter } from "react-router-dom";
 import RootLayout from "../layout/RootLayout";
 import Home from "../pages/homepage/Home";
 import Stats from "../pages/stats/Stats";
 import NotFoundPage from "../pages/notFound/NotFoundPage";
 import FriendsDetails from "../component/homepage/FriendsDetails";
-
+import Timeline from "../pages/timeline/Timeline";
 
 export const router = createBrowserRouter([
   {
@@ -22,11 +22,11 @@ export const router = createBrowserRouter([
          },
       
       {
-        path: "Timeline",
-        element: <h1>Timeline</h1>,
+        path: "timeline",
+        element: <Timeline />,
       },
       {
-        path: "Stats",
+        path: "stats",
         element: <Stats />,
       },
     ],
