@@ -10,15 +10,19 @@ import { FiVideo } from "react-icons/fi";
 import { FaHistory } from "react-icons/fa";
 import { FaCommentDots, FaVideo, FaUserFriends } from "react-icons/fa";
 import { TimelineContext } from "../../context/TimelineContext";
+import { toast } from "react-toastify";
+
 
 const FriendsDetails = () => {
+
+
+
   const { id } = useParams();
   const [friend, setFriend] = useState(null);
   const [loading, setLoading] = useState(true);
-  // const [timelineOpen, setTimelineOpen] = useState([]);
-  
-  
   const { timelineOpen, setTimelineOpen } = useContext(TimelineContext);
+
+
 
   const cardStyle =
     "bg-white rounded p-4 border-2 border-gray-300 transition-all duration-300 hover:shadow-xl hover:-translate-y-2 hover:scale-[1.02]";
@@ -51,13 +55,16 @@ const FriendsDetails = () => {
     "Almost Due": "bg-yellow-400",
   };
 
-  const handleTimelineOpen = (type) => {
+  const handleCheckIn = (type) => {
     const newEntry = {
+      id: Date.now(),
       type,
       description: `${type} interaction`,
       date: new Date().toLocaleDateString(),
     };
+
     setTimelineOpen((prev) => [...prev, newEntry]);
+     toast(`${type} with ${friend.name}`);
   };
 
   const handleSnooze = () => {
@@ -70,7 +77,6 @@ const FriendsDetails = () => {
 
     setTimelineOpen((prev) => [...prev, newEntry]);
   };
-
 
   const handleArchive = () => {
     const newEntry = {
@@ -88,7 +94,6 @@ const FriendsDetails = () => {
     }));
   };
 
-
   const handleDelete = () => {
     const newEntry = {
       id: Date.now(),
@@ -96,12 +101,10 @@ const FriendsDetails = () => {
       description: "Friend deleted",
       date: new Date().toLocaleDateString(),
     };
-
     setTimelineOpen((prev) => [...prev, newEntry]);
-
-    
     setFriend(null);
   };
+
 
 
 
@@ -181,7 +184,7 @@ const FriendsDetails = () => {
           <div className="grid grid-cols-3 gap-2">
             <button
               className={`${cardStyle} ease-out flex flex-col items-center justify-center gap-2`}
-              onClick={() => handleTimelineOpen("Call")}
+              onClick={() => handleCheckIn("Call")}
             >
               <h2 className="text-center">
                 <FiPhoneCall />
@@ -190,7 +193,7 @@ const FriendsDetails = () => {
             </button>
             <button
               className={`${cardStyle} ease-out flex flex-col items-center justify-center gap-2`}
-              onClick={() => handleTimelineOpen("Text")}
+              onClick={() => handleCheckIn("Text")}
             >
               <h2>
                 <MdOutlineTextsms />
@@ -199,7 +202,7 @@ const FriendsDetails = () => {
             </button>
             <button
               className={`${cardStyle} ease-out flex flex-col items-center justify-center gap-2`}
-              onClick={() => handleTimelineOpen("Video Call")}
+              onClick={() => handleCheckIn("Video Call")}
             >
               <h2>
                 <FiVideo />

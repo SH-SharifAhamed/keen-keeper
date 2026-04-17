@@ -4,7 +4,7 @@ import { FaCommentDots, FaVideo, FaUserFriends } from "react-icons/fa";
 import { FiPhoneCall } from "react-icons/fi";
 
 const Timeline = () => {
-     const { timelineOpen, setTimelineOpen } = useContext(TimelineContext);
+     const { timelineOpen } = useContext(TimelineContext);
 
      const [filter, setFilter] = useState("all");
      const filteredTimeline =
